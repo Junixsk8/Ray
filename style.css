@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+}
+
+/* Vídeo de fundo */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  filter: brightness(0.5);
+}
+
+/* CAPA */
+.capa {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(20, 10, 10, 0.6);
+  color: #f5d6c6;
+  text-align: center;
+  padding: 20px;
+}
+
+.capa h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.capa button {
+  padding: 12px 25px;
+  background: #7a2e2e;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.capa button:hover {
+  background: #a33f3f;
+}
+
+/* CARTA */
+.carta {
+  display: none;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  background: rgba(10, 5, 5, 0.8);
+  color: #f1e1d0;
+  padding: 30px;
+}
+
+.carta .texto {
+  max-width: 900px;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  text-align: justify;
+}
+
+/* Responsivo para celular */
+@media (max-width: 768px) {
+  .capa h1 {
+    font-size: 2rem;
+  }
+
+  .carta .texto {
+    font-size: 1rem;
+    padding: 10px;
+  }
+}
